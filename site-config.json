@@ -1,0 +1,32 @@
+{
+  "shopName": "Butterfly Collection",
+  "slug": "butterfly-collection",
+  "preset": "fashion",
+  "tagline": "Trendy | Elegant | Affordable",
+  "city": "Godhra, Gujarat",
+  "address": "5, Dhankawad, Godhra, Gujarat 389001",
+  "storeTimings": "Mon-Sat: 9:30AM - 9PM, Sun: 9:30AM - 7PM",
+  "whatsappNumber": "919274788086",
+  "phoneDisplay": "+91 92747 88086",
+  "email": "",
+  "instagramHandle": "@butterflycollectionl",
+  "instagramUrl": "https://www.instagram.com/butterflycollectionl/",
+  "logoUrl": "./logo.png",
+  "colors": {
+    "primary": "#C2185B",
+    "primaryDark": "#7E103B",
+    "primaryLight": "#CF4B7F",
+    "heroBg": "#5D0C2C",
+    "footerBg": "#4A0923",
+    "secondary": "#FDF2F8",
+    "accent": "#1E1B4B",
+    "accentLight": "#6D6B8A",
+    "accentDark": "#17153B"
+  },
+  "sanity": {
+    "projectId": "9bwu35u4",
+    "dataset": "production",
+    "apiVersion": "2024-05-01"
+  },
+  "web3formsKey": ""
+}
